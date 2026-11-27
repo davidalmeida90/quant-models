@@ -1,0 +1,12 @@
+{
+ "source": "Cboe delayed quotes, SPX and SPXW, 9 Sep 2026 close (snapshot 2026-09-09 16:56:30); aggregates computed by gex_strategy/gex.py",
+ "asof": "2026-09-09",
+ "spot": 7637.0601,
+ "net_bn": -40.694539724631085,
+ "calls_bn": 293.08133039552484,
+ "puts_bn": -333.7758701201559,
+ "contracts": 19859,
+ "expiries": 48,
+ "open_interest": 21974909.0,
+ "convention": "dealers long every call and short every put; Black-Scholes gamma, 4% rate, 4 hour floor on T"
+}

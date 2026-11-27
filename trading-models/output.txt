@@ -1,0 +1,51 @@
+==============================================================================
+1. GEX, dealer gamma exposure
+==============================================================================
+one 7,700 call, 30 days, 13% vol, 10,000 contracts open: +0.81bn per 1% move
+19,859 contracts on 48 expiries, net dealer gamma -40.7bn per 1% move
+calls +293.1bn, puts -333.8bn, expiring within a day -31.8bn
+gamma flip 7,667, spot 7,637, -0.4% from it
+call wall 7,800 (+5.3bn), put wall 7,500 (-9.0bn)
+
+==============================================================================
+2. Gamma scalping, 2 Nov 2026, paper account fills
+==============================================================================
+bought the 7615 straddle for 253.60 points, implied vol 15.0%
+theta -650 dollars a trading day, breakeven move 72 points (0.95%), realized vol over the run 10.9%
+straddle +770.00, MES hedges +138.75, commissions -8.96, total +899.79 dollars
+implied vol 15.03% to 15.56%: worth +886, everything else +14 dollars
+
+==============================================================================
+3. Almgren-Chriss optimal execution
+==============================================================================
+ADBE 235.55, 3.70M shares a day, session vol 1.87%; first 30 minutes 16.7% of the volume, last 30 minutes 16.6%
+order: sell 369,562 shares, 87.1M dollars; risk aversion 3.19e-07
+TWAP            expected cost   8.1 bp, risk  152.7 bp, half sold by 12:45
+VWAP            expected cost   6.7 bp, risk  143.7 bp, half sold by 12:20
+Almgren-Chriss  expected cost  14.6 bp, risk  110.3 bp, half sold by 10:00
+
+==============================================================================
+4. Avellaneda-Stoikov market making, simulated fills
+==============================================================================
+real SPY path, Yahoo Finance 5 minute bars, 2026-11-25
+SPY 702.62 at the open, 716.71 at the close, +2.01%
+k 2.97 per dollar, A 1.88 per bar, session vol 0.77%
+spread at the open 0.96, at the close 0.67, skew per lot held at the open 0.29 dollars
+                   mean_pnl   sd_pnl  avg_abs_lots
+quotes                                            
+inventory skew      2554.66  1229.29          0.82
+skew, touch fills   -655.95      NaN          0.96
+symmetric           2857.26  7051.12          3.26
+
+==============================================================================
+5. LLM trading agents, Harness Arena on Alpaca paper
+==============================================================================
+                         live-1026  live-1027  two days  live-1026 luck  live-1027 luck
+dsh + DeepSeek               -0.52       0.94      0.42            4.97           99.31
+dsh + Haiku                  -0.38       0.53      0.15            7.50           85.49
+Claude Code + DeepSeek       -0.63       0.93      0.29            1.23           99.99
+Claude Code + Haiku          -0.29       0.58      0.29           16.25           89.80
+TradingAgents, DeepSeek       0.11       0.42      0.53           92.74           61.91
+SPY                          -0.14       0.52      0.38             NaN             NaN
+
+charts in charts/, numbers in results.json
